@@ -30,7 +30,7 @@
     "@element-plus/nuxt": "^1.0.5",
     "@mysigmail/vue-email-components": "file:../components",
     "@vueuse/core": "^10.2.1",
-    "element-plus": "^2.3.7",
+    "element-plus": "^2.14.0",
     "html-to-text": "^9.0.5",
     "pretty": "^2.0.0",
     "sass": "^1.63.6",

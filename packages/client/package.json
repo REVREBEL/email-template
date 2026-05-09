@@ -12,7 +12,7 @@
   },
   "devDependencies": {
     "@antfu/eslint-config": "^0.39.5",
-    "@nuxt/devtools": "latest",
+    "@nuxt/devtools": "^3.2.4",
     "@types/node": "^18",
     "@types/nodemailer": "^6.4.8",
     "@types/prettier": "^2.7.3",
